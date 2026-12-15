@@ -56,6 +56,13 @@
   ],
   "publications": [
     {
+      "name": "Synergy of Machine Learning and Domain Expertise Enables Asymmetric Synthesis of Ferrocenophanes",
+      "publisher": "Transformative Chemistry",
+      "releaseDate": "2026-12-04",
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/tch2.70027",
+      "summary": "We developed a machine learning model that can predict the enantioselectivity of Pd-catalyzed asymmetric C-H activation reactions, enabling the discovery of new chiral ferrocenophanes. (Co-first author)"
+    },
+    {
       "name":"A retrieval-augmented agent bridges virtual screening and automated synthesis",
       "publisher": "ChemRxiv",
       "releaseDate": "2026-09-07",
