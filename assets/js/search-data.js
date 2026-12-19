@@ -435,6 +435,9 @@ ninja.data = [{
           section: "News",},{id: "news-our-paper-titled-a-retrieval-augmented-agent-bridges-virtual-screening-and-automated-synthesis-has-been-submitted-to-chemrxiv",
           title: 'Our paper titled “A retrieval-augmented agent bridges virtual screening and automated synthesis” has...',
           description: "",
+          section: "News",},{id: "news-our-paper-titled-synergy-of-machine-learning-and-domain-expertise-enables-asymmetric-synthesis-of-ferrocenophanes-has-been-published-on-transformative-chemistry",
+          title: 'Our paper titled “Synergy of Machine Learning and Domain Expertise Enables Asymmetric Synthesis...',
+          description: "",
           section: "News",},{
         id: 'social-email',
         title: 'email',
